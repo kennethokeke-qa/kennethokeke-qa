@@ -14,8 +14,6 @@ I test web apps and REST APIs, and I write the bug reports and test cases that d
 
 ### Projects
 
+- **[qa-portfolio](https://github.com/kennethokeke-qa/qa-portfolio):** case studies from real API and web testing projects, plus a sample bug report and test cases
 - **[qa-automation-practice](https://github.com/kennethokeke-qa/qa-automation-practice):** Playwright + TypeScript UI and API tests with Page Objects, Docker and a 3-stage GitHub Actions pipeline
 
-### Coming soon
-
-- Case studies from real API and web testing projects
