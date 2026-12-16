@@ -12,7 +12,10 @@ I test web apps and REST APIs, and I write the bug reports and test cases that d
 - **Bug reporting:** clear steps, expected vs actual, severity and evidence
 - **Learning now:** CI/CD with GitHub Actions and Docker. 
 
+### Projects
+
+- **[qa-automation-practice](https://github.com/kennethokeke-qa/qa-automation-practice):** Playwright + TypeScript UI and API tests with Page Objects, Docker and a 3-stage GitHub Actions pipeline
+
 ### Coming soon
 
-- A public Playwright + TypeScript practice suite
 - Case studies from real API and web testing projects
